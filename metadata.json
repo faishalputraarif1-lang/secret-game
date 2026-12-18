@@ -1,0 +1,6 @@
+{
+  "name": "Selamatkan Sall! — Petualangan Pixel Art",
+  "description": "Game petualangan 2D pixel art santai, lucu, dan dramatis-komikal untuk merayakan ulang tahun ke-21 Assa.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
